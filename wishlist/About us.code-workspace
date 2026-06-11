@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../About us"
+		},
+		{
+			"path": "../Contact us"
+		},
+		{
+			"path": "../Login Rigister"
+		},
+		{
+			"path": "../Shopping cart"
+		},
+		{
+			"path": "."
+		}
+	]
+}

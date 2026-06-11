@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+</head>
+
+<style>
+
+
+   * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+    }
+
+
+
+
+    /* ===== TOP NAV BAR ===== */
+    .top-nav-container {
+      background: #2e7d32;
+      overflow: hidden;
+      height: 30px;
+      width: 100%;
+      display: flex;
+    }
+
+    .top-nav-bar {
+      display: flex;
+      flex-shrink: 0;
+      gap: 40px;
+      padding: 20px 0;
+      align-items: center;
+      justify-content: space-around;
+      min-width: 100%;
+      animation: scroll 40s linear infinite;
+      color: #fff;
+    }
+
+    
+    @keyframes scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    }
+
+    
+    /* ===== NAVBAR ===== */
+    .navbar {
+      background: #ffeb3b;
+      padding: 18px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 55px;
+    }
+
+    .logo span {
+      font-size: 42px;
+      font-weight: 700;
+      color: #2e7d32;
+    }
+
+    .nav-links a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #2e7d32;
+    }
+
+    .nav-icons {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 48px;
+    }
+
+
+    
+    /* ===== SHOP DROPDOWN ===== */
+    .shop-dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .shop-menu {
+      position: absolute;
+      top: 20px;
+      left: 0;
+      width: 260px;
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px 0;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      display: none;
+      z-index: 9999;
+    }
+
+    .shop-menu a {
+      display: block;
+      padding: 12px 20px;
+      color: #b87333;
+      font-weight: 500;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .shop-menu a:hover {
+      background: #fff8e1;
+      padding-left: 28px;
+    }
+
+    .headingabout {
+        text-align: center;
+        color: blue;
+    }
+
+    .deepu {
+        text-align: center;
+        color: #444;
+
+    }
+
+    .section-deepu {
+        margin-top: 35px;
+        margin-bottom: 20px;
+        font-size: 20px;
+        color: #444;
+        font-weight: 600;
+        text-align: center;
+    }
+
+    .info {
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .info h3 {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .info p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    .email {
+        color: #d35400;
+        font-weight: 500;
+    }
+
+    .address {
+        text-align: center;
+    }
+
+    #chak-box li{
+        color: #444;
+        list-style: none;       
+    }
+
+
+
+
+
+    
+
+ /* ===== BOTTOM FIXED BAR ===== */
+    .bottom-bar {
+      position: fixed;
+      /* position: absolute; */
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #ffe91f;
+      border-top: 2px solid #e0e0e0;
+      padding: 10px 0;
+      height: 60px;
+      /* display: none; */
+      display: flex;
+      justify-content: space-around;
+      /* align-items: center; */
+      z-index: 9999;
+    }
+
+    /* bottom bar links */
+    .bottom-bar a {
+      text-decoration: none;
+      color: #555;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* hover / active effect */
+    .bottom-bar a:hover {
+      color: #2e7d32;
+    }
+
+    /* icons style (emoji or fontawesome) */
+    .bottom-bar a span {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+
+    
+.logo img {
+      width: 120px;
+      padding-left: 50px;
+    }
+
+    
+
+    /* ===== SHOP DROPDOWN ===== */
+    .shop-dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .shop-menu {
+      position: absolute;
+      top: 20px;
+      left: 0;
+      width: 260px;
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px 0;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      display: none;
+      z-index: 9999;
+    }
+
+    .shop-menu a {
+      display: block;
+      padding: 12px 20px;
+      color: #b87333;
+      font-weight: 500;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .shop-menu a:hover {
+      background: #fff8e1;
+      padding-left: 28px;
+    }
+
+    /* Hover open */
+    .shop-dropdown:hover .shop-menu {
+      display: block;
+    }
+
+
+
+
+
+    @keyframes scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    }
+
+
+    
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #f3f2ee;
+      padding: 60px 80px;
+      display: flex;
+      gap: 120px;
+      flex-wrap: wrap;
+    }
+
+    .footer h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #8b6a4a;
+    }
+
+    .footer a {
+      display: block;
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .footer a:hover {
+      color: #8b6a4a;
+      padding-left: 5px;
+    }
+
+    /* Mobile Responsive */
+    @media(max-width:768px) {
+      .top-nav-bar {
+        gap: 20px;
+      }
+
+      .top-nav-bar span {
+        font-size: 12px;
+      }
+
+      .navbar {
+        padding: 15px 20px;
+        justify-content: center;
+      }
+
+      .nav-links {
+        display: none;
+      }
+      
+      .logo span {
+        font-size: 32px;
+      }
+
+      .headingabout h1 {
+        font-size: 28px;
+      }
+
+      .deepu, .info p {
+        font-size: 14px;
+        padding: 0 15px;
+      }
+      
+      .section-deepu {
+        font-size: 18px;
+      }
+
+      .footer {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 20px;
+      }
+    }
+
+</style>
+
+<body>
+
+
+
+
+  
+  <!-- TOP NAV BAR -->
+  <div class="top-nav-container">
+    <div class="top-nav-bar">
+      <span>Welcome to MiniMart</span>
+      <span>Free Shipping on Orders Over ₹500</span>
+      <span>Call us: +91 98765 43210</span>
+      <span>Get 20% Off on First Order</span>
+    </div>
+    <div class="top-nav-bar">
+      <span>Welcome to MiniMart</span>
+      <span>Free Shipping on Orders Over ₹500</span>
+      <span>Call us: +91 98765 43210</span>
+      <span>Get 20% Off on First Order</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <img src="https://myminimart.in/wp-content/uploads/2025/08/cropped-Transparrent-minimart-Mobile.png">
+    </div>
+
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <div class="shop-dropdown">
+        <a href="#" class="shop-link">Shop ▾</a>
+
+        <div class="shop-menu">
+          <a href="#">Grocery</a>
+          <a href="#">Biscuits, Cake & Chocolate</a>
+          <a href="#">Vegetables</a>
+          <a href="#">Spices, Salt & Sugar</a>
+          <a href="#">Personal Care</a>
+          <a href="#">Oral Care</a>
+          <a href="#">Hair Care</a>
+          <a href="#">Baby Care</a>
+          <a href="#">Cleaning Essentials</a>
+          <a href="#">Health & Wellness</a>
+          <a href="#">Namkin & Snacks</a>
+          <a href="#">Stationery</a>
+          <a href="#">Cold Drinks</a>
+          <a href="#">Offer Section</a>
+        </div>
+      </div>
+
+  <a href="../About us/About.html">About</a>
+  <a href="../Contact us/index.html">Contact</a>
+   <a href="../wishlist/index.html">💛</a>
+    </div>
+
+    <div class="nav-icons">
+
+    </div>
+  </div>
+
+
+
+  <div class="bottom-bar">
+    <a href="../index.html"><span></span>Home</a>
+    <a href="#"><span></span>Shop</a>
+    <a href="#"><span></span>Cart</a>
+  </div>
+  
+
+    <div class="headingabout">
+        <h1>About us</h1>
+        <p class="deepu">Welcome to MiniMart, your trusted neighborhood destination for all your grocery and daily
+            needs..</p>
+
+        <p class="deepu">At MiniMart, we believe shopping should be easy, affordable, and enjoyable. That’s why we bring
+            you a wide
+            range of quality products — from fresh fruits and vegetables to packaged foods, <br>household essentials, and
+            more — all under one roof.
+        </p>
+
+    </div>
+
+    <h2 class="section-deepu">🌟 Our Story</h2>
+
+    <div class="deepu">
+        <p>Founded with the vision of making everyday shopping convenient for everyone, MiniMart has been serving the
+            community with care and dedication. We understand the value of your time and <br>money, so we strive to offer
+            the best products at competitive prices.</p>
+        <p>Whether you’re picking up your weekly groceries, finding a quick snack, or stocking up on essentials, MiniMart is here to meet your needs with a smile.</p>
+    </div>
+
+    <div class="info">
+
+    <h2 class="section-deepu">🛒 Why Shop With Us?</h2>
+    <ul id="chak-box">
+        <li>✅ Fresh & Quality Products</li>
+        <li>✅ Affordable Prices</li>
+        <li>✅ Friendly & Helpful Staff</li>
+        <li>✅ Convenient Location</li>
+        <li>✅ Clean & Comfortable Shopping Experience</li>
+    </ul>
+
+
+
+    <p>We are more than just a store — we are part of your community. Your satisfaction is our top priority.</p>
+
+    <h2 class="section-deepu">📈 Our Mission</h2>
+
+    <p>To deliver a delightful shopping experience while providing quality products and exceptional service to our customers every day.</p>
+    </div>
+
+
+
+
+      <div class="footer">
+    <div class="Company">
+      <h1>Company</h1>
+      <a href="About.html">About</a>
+      <a href="#">Account</a>
+      <a href="#">Career</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+
+
+    <div class="">
+      <h1>Account</h1>
+      <a href="#">Help Ticket</a>
+      <a href="#">Track My Order</a>
+      <a href="#">View Cart</a>
+      <a href="#">Wishlist</a>
+    </div>
+  </div>
+
+</body>
+
+</html>

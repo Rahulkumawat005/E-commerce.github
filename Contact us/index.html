@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ 
+ <style>
+
+
+
+
+
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff;
+    }
+
+
+    /* ===== TOP NAV BAR ===== */
+    .top-nav-container {
+      background: #2e7d32;
+      overflow: hidden;
+      height: 30px;
+      display: flex;
+    }
+
+    .top-nav-bar {
+      display: flex;
+      flex-shrink: 0;
+      gap: 40px;
+      padding: 20px 0;
+      align-items: center;
+      justify-content: space-around;
+      min-width: 100%;
+      animation: scroll 40s linear infinite;
+      color: #fff;
+    }
+
+
+
+
+    
+
+    /* ===== SHOP DROPDOWN ===== */
+    .shop-dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .shop-menu {
+      position: absolute;
+      top: 20px;
+      left: 0;
+      width: 260px;
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px 0;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      display: none;
+      z-index: 9999;
+    }
+
+    .shop-menu a {
+      display: block;
+      padding: 12px 20px;
+      color: #b87333;
+      font-weight: 500;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .shop-menu a:hover {
+      background: #fff8e1;
+      padding-left: 28px;
+    }
+
+    /* Hover open */
+    .shop-dropdown:hover .shop-menu {
+      display: block;
+    }
+
+
+
+
+
+    @keyframes scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      background: #ffeb3b;
+      /* padding: 18px 40px; */
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+
+    .logo img {
+      width: 150px;
+      padding-left: 50px;
+    }
+
+   
+
+    .nav-links a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #2e7d32;
+    }
+
+    .nav-icons {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 18px;
+    }
+
+
+
+
+
+
+.contact-deepu {
+  max-width: 800px;
+  text-align: center;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.contact-deepu h1 {
+  font-size: 40px;
+  color: #0b3cc1;
+  margin-bottom: 20px;
+}
+
+.deepu {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.section-deepu {
+  margin-top: 35px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #444;
+  font-weight: 600;
+}
+
+.info {
+  margin-bottom: 25px;
+}
+
+.info h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.info p {
+  font-size: 14px;
+  color: #555;
+}
+
+.email {
+  color: #d35400;
+  font-weight: 500;
+}
+
+.address {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+
+
+
+ /* ===== BOTTOM FIXED BAR ===== */
+    .bottom-bar {
+      position: fixed;
+      /* position: absolute; */
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #ffe91f;
+      border-top: 2px solid #e0e0e0;
+      padding: 10px 0;
+      height: 60px;
+      /* display: none; */
+      display: flex;
+      justify-content: space-around;
+      /* align-items: center; */
+      z-index: 9999;
+    }
+
+    /* bottom bar links */
+    .bottom-bar a {
+      text-decoration: none;
+      color: #555;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* hover / active effect */
+    .bottom-bar a:hover {
+      color: #2e7d32;
+    }
+
+    /* icons style (emoji or fontawesome) */
+    .bottom-bar a span {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+
+
+ /* ===== FOOTER ===== */
+    .footer {
+      background: #f3f2ee;
+      padding: 60px 80px;
+      display: flex;
+      gap: 120px;
+      flex-wrap: wrap;
+    }
+
+    .footer h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #8b6a4a;
+    }
+
+    .footer a {
+      display: block;
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .footer a:hover {
+      color: #8b6a4a;
+      padding-left: 5px;
+    }
+
+ /* Mobile Responsive */
+ @media(max-width:768px) {
+      .top-nav-bar {
+        gap: 20px;
+      }
+
+      .top-nav-bar span {
+        font-size: 12px;
+      }
+
+      .navbar {
+        padding: 15px 20px;
+        justify-content: center;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .contact-deepu h1 {
+        font-size: 32px;
+      }
+
+      .footer {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 20px;
+      }
+    }
+
+ </style>
+</head>
+<body>
+
+
+
+
+
+  
+  <!-- TOP NAV BAR -->
+  <div class="top-nav-container">
+    <div class="top-nav-bar">
+      <span>Welcome to MiniMart</span>
+      <span>Free Shipping on Orders Over ₹500</span>
+      <span>Call us: +91 98765 43210</span>
+      <span>Get 20% Off on First Order</span>
+    </div>
+    <div class="top-nav-bar">
+      <span>Welcome to MiniMart</span>
+      <span>Free Shipping on Orders Over ₹500</span>
+      <span>Call us: +91 98765 43210</span>
+      <span>Get 20% Off on First Order</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <img src="https://myminimart.in/wp-content/uploads/2025/08/cropped-Transparrent-minimart-Mobile.png">
+    </div>
+
+    <div class="nav-links">
+      <a href="../index.html">Home</a>
+      <div class="shop-dropdown">
+        <a href="#" class="shop-link">Shop ▾</a>
+
+        <div class="shop-menu">
+          <a href="#">Grocery</a>
+          <a href="#">Biscuits, Cake & Chocolate</a>
+          <a href="#">Vegetables</a>
+          <a href="#">Spices, Salt & Sugar</a>
+          <a href="#">Personal Care</a>
+          <a href="#">Oral Care</a>
+          <a href="#">Hair Care</a>
+          <a href="#">Baby Care</a>
+          <a href="#">Cleaning Essentials</a>
+          <a href="#">Health & Wellness</a>
+          <a href="#">Namkin & Snacks</a>
+          <a href="#">Stationery</a>
+          <a href="#">Cold Drinks</a>
+          <a href="#">Offer Section</a>
+        </div>
+      </div>
+
+  <a href="../About us/About.html">About</a>
+  <a href="index.html">Contact</a>
+   <a href="../wishlist/index.html">💛</a>
+    </div>
+
+    <div class="nav-icons">
+
+    </div>
+  </div>
+
+
+
+  <div class="bottom-bar">
+    <a href="../index.html"><span></span>Home</a>
+    <a href="#"><span></span>Shop</a>
+    <a href="#"><span></span>Cart</a>
+  </div>
+  
+
+  <div class="contact-deepu">
+    <h1>Contact us</h1>
+
+    <p class="deepu">
+      We're here to help! Whether you have a question, feedback, or need assistance,
+      feel free to reach out to us.
+    </p>
+
+    <p class="deepu">
+      Our team is ready to assist you with your shopping experience at MiniMart.
+    </p>
+
+    <h2 class="section-deepu">📞 Get in Touch</h2>
+
+    <div class="info">
+      <h3>Phone:</h3>
+      <p>+91-9547766555 (Customer Support)</p>
+      <p>Available: Monday – Saturday, 9:00 AM – 7:00 PM</p>
+    </div>
+
+    <div class="info">
+      <h3>Email:</h3>
+      <p class="email">support@myminimart.in</p>
+      <p>We aim to respond to all emails within 24 hours.</p>
+    </div>
+
+    <div class="info">
+      <h3>WhatsApp:</h3>
+      <p>9672760574</p>
+      <p>Chat with us directly on WhatsApp for quick queries.</p>
+    </div>
+
+    <h2 class="section-deepu">📍 Our Store Location</h2>
+
+    <p class="address">
+      MiniMart (A unit of AA Enterprise)<br>
+      Pubar Panduk Ausgram, Purba Bardhaman,<br>
+      Pin-713152, West Bengal
+    </p>
+  </div>
+
+
+
+  
+  <div class="footer">
+    <div class="Company">
+      <h1>Company</h1>
+      <a href="../About us/About.html">About</a>
+      <a href="#">Account</a>
+      <a href="#">Career</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+
+
+    <div class="">
+      <h1>Account</h1>
+      <a href="#">Help Ticket</a>
+      <a href="#">Track My Order</a>
+      <a href="#">View Cart</a>
+      <a href="#">Wishlist</a>
+    </div>
+  </div>
+
+</body>
+</html>
